@@ -1,5 +1,5 @@
 /* Hallmark · shape: Product stage · genre: atmospheric · theme: brand · redesign: full
- * paper: oklch(19% 0.04 262) · accent: oklch(72% 0.13 262) · display: Instrument Serif · body: Geist · hero: Stage, headline left, two real screens bleeding off the bottom over a lit tile grid · nav: wordmark left, section links, two actions · footer: kept, policies and the legal lines
+ * paper: oklch(19% 0.04 262) · accent: oklch(72% 0.13 262) · display: Source Serif 4 · body: Geist · hero: Stage, headline left, two real screens bleeding off the bottom over a lit tile grid · nav: wordmark left, section links, two actions · footer: kept, policies and the legal lines
  * axes: dark/roman-serif/chromatic-blue · posture: Stage · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, the owner asked for the OPnotic look (eyebrow lines, an italic accent word, icon cards) so those stay on his say-so; kept to one italic word and one eyebrow per band */
 /* Hallmark · waive 54 · the owner asked for the same eyebrow labels as opnotic.com */
@@ -7,8 +7,8 @@
 /* Hallmark · waive 58 · the owner asked for more detail under both exams, and the pricing section carries the billing terms word for word */
 @import url("./tokens.css");
 @import url("./base.css");
-@font-face { font-family: "Instrument Serif"; src: url("/fonts/instrument-serif-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Instrument Serif"; src: url("/fonts/instrument-serif-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url("/fonts/source-serif-4-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url("/fonts/source-serif-4-latin-500-italic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("/fonts/geist-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("/fonts/geist-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("/fonts/geist-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
@@ -37,7 +37,7 @@ svg.ico { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-wi
 /* nav */
 .nav { display: flex; align-items: center; gap: var(--space-lg); min-height: 76px; }
 .brand { display: inline-flex; align-items: center; gap: var(--space-sm); font-weight: 600; font-size: var(--text-lg); text-decoration: none; margin-right: auto; }
-.brand img { height: 26px; width: auto; }
+.brand img { height: 34px; width: auto; }
 .nav a:not(.brand):not(.btn) { color: var(--color-muted); text-decoration: none; font-size: var(--text-sm); }
 .nav a:not(.brand):not(.btn):hover { color: var(--color-ink); }
 .nav .btn { min-height: 40px; font-size: var(--text-sm); padding: 0 var(--space-md); }
@@ -55,7 +55,7 @@ svg.ico { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-wi
 .stage { position: relative; height: 400px; }
 .phone { position: absolute; border-radius: var(--radius-phone); border: 1px solid #2A4262; box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.7), 0 0 0 6px #0B1A2E; width: 190px; height: auto; }
 .phone.p1 { left: 0; top: 40px; z-index: 2; }
-.phone.p2 { left: 150px; top: 0; }
+.phone.p2 { left: 200px; top: 0; }
 
 /* trust strip */
 .strip { padding-block: var(--space-lg); border-block: 1px solid var(--color-rule); background: var(--color-paper-2); }
@@ -164,9 +164,9 @@ footer p { max-width: 70ch; margin-top: var(--space-xs); }
   .hero-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-2xl); padding-top: var(--space-2xl); height: 704px; }
   .hero-copy { align-self: center; padding-bottom: var(--space-2xl); }
   .stage { height: 100%; }
-  .phone { width: 262px; }
+  .phone { width: 300px; }
   .phone.p1 { left: 0; top: 120px; }
-  .phone.p2 { left: 290px; top: 12px; }
+  .phone.p2 { left: 270px; top: 10px; }
   .panel-top { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-3xl); }
   .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .flow { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--gap-columns); }
@@ -181,3 +181,26 @@ footer p { max-width: 70ch; margin-top: var(--space-xs); }
 @media (max-width: 40rem) { .nav a:not(.brand):not(.btn) { display: none; } .nav .btn { white-space: nowrap; } .hero .actions .btn { width: 100%; } .meta > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-3xs); } }
 .card .how { margin-top: var(--space-xs); color: var(--color-ink-2); }
 .card .how b { color: var(--color-ink); font-weight: 600; }
+
+/* real screenshots on cards and sections */
+.feats { gap: var(--space-lg); }
+.card.feat { padding: 0; overflow: clip; display: flex; flex-direction: column; }
+.card.feat .shot { margin: 0; aspect-ratio: 4 / 4.2; overflow: clip; background: var(--color-paper-2); border-bottom: 1px solid var(--color-rule); }
+.card.feat .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; border: 0; border-radius: 0; box-shadow: none; }
+.card.feat .shot.bottom img { object-position: bottom; }
+.card.feat .fb { padding: var(--space-lg); }
+.card.feat.noimg .fb { padding-top: var(--space-xl); }
+ul.dots { list-style: none; margin: var(--space-lg) 0 0; padding: 0; display: grid; gap: var(--space-sm); color: var(--color-ink-2); }
+ul.dots li { padding-left: var(--space-md); position: relative; font-size: var(--text-sm); line-height: 1.55; }
+ul.dots li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--color-gold); }
+ul.dots b { color: var(--color-ink); font-weight: 600; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); align-items: start; margin-bottom: var(--space-3xl); }
+.duo-text .panel-title { max-width: 18ch; }
+.duo-text .lead { margin-top: var(--space-md); color: var(--color-ink-2); }
+.trio { display: flex; gap: var(--space-sm); justify-content: center; align-items: flex-start; }
+.trio img { width: 32%; border-radius: var(--radius-card); border: 1px solid #2A4262; box-shadow: 0 30px 70px -24px rgba(0,0,0,.7); height: auto; }
+.trio img:nth-child(2) { margin-top: var(--space-xl); }
+@media (min-width: 60rem) { .duo { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); } .duo.flip .duo-text { order: 2; } .shots img { width: min(31%, 250px); } }
+.hero h1 { font-size: clamp(2.5rem, 3.6vw + 1rem, 4.25rem); max-width: 14ch; line-height: 1.04; }
+.strip ul { gap: var(--space-xs) var(--space-lg); }
+@media (min-width: 60rem) { .phone { width: 280px; } .phone.p1 { left: 0; top: 130px; } .phone.p2 { left: 310px; top: 20px; } }

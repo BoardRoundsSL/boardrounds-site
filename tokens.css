@@ -14,7 +14,7 @@
   --color-accent: #7EA2FF; --color-accent-ink: #0A1426; --color-focus: #F4C542;
   --s2-bg: #120F1F; --s2-card: #1A1530; --s2-card2: #231B3B; --s2-line: #2E2650; --s2-text: #EEEAF8; --s2-soft: #B7A9E0; --s2-accent: #B69CFF; --s2-ink: #1A1236; --s2-good: #6EE7A8; --s2-chip: #2A2148; --s2-chip-line: #3D3170; --s2-chip-text: #D9CCFF;
   --color-night: #10243E; --color-night-2: #0B1A2E; --color-on-night: #F6F8FC; --color-on-night-muted: #B9C8E0; --color-night-rule: #2A4262; --color-gold: #F4C542; --color-gold-ink: #10243E;
-  --font-display: "Instrument Serif", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif; --display-weight: 400; --font-outlier: var(--font-body);
+  --font-display: "Source Serif 4", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif; --display-weight: 500; --font-outlier: var(--font-body);
   --radius-card: 14px; --radius-phone: 34px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
   --tracking-display: -0.015em;
 }
