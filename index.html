@@ -6,71 +6,155 @@
 <meta property="og:description" content="Boards of clues for Step 1, short clinical cases for Step 2 CK, and daily review. Free to start.">
 <meta property="og:image" content="https://boardrounds.app/og-banner.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><meta property="og:url" content="https://boardrounds.app/">
 <link rel="icon" href="/br-icon-32.png"><link rel="shortcut icon" href="/br-icon.ico"><link rel="apple-touch-icon" href="/br-icon-180.png">
-<style>
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0;color:#10243E;line-height:1.6;background:#F3F6FB}
-.w{max-width:760px;margin:0 auto;padding:28px 20px}
-nav a{margin-right:14px;color:#1D48A8;text-decoration:none;font-weight:600}
-h1{font-size:34px;line-height:1.2;margin:28px 0 12px}h2{font-size:22px;margin:0 0 10px}h3{font-size:17px;margin:0 0 4px}
-a{color:#1D48A8}
-.lead{font-size:18px;margin:0 0 20px}
-.btns a{display:inline-block;margin:0 10px 10px 0;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}
-.p{background:#1D48A8;color:#fff}.s{background:#fff;color:#1D48A8;border:1.5px solid #1D48A8}
-section{margin-top:34px}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.c{background:#fff;border:1px solid #D9E2F0;border-radius:14px;padding:16px}
-.c p{margin:0;font-size:15px}
-.price{font-size:26px;font-weight:800;margin:0}.small{font-size:14px;color:#3B536F}
-.top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:#10243E!important;margin-right:auto!important}.brand img{height:28px;width:auto}
-.hero{background:linear-gradient(135deg,#10243E,#1D48A8);color:#fff;border-radius:20px;padding:34px 26px;margin:22px 0 8px;position:relative;overflow:hidden}
-.hero h1{margin:0 0 12px;color:#fff}.hero .lead{color:#E3EBFA}.hero .small{color:#C9D8F2}
-.hero .p{background:#F4C542;color:#10243E}.hero .s{background:transparent;color:#fff;border-color:#fff}
-.hero .mark{position:absolute;right:-18px;bottom:-14px;width:190px;opacity:.14}
-.save{display:inline-block;background:#F4C542;color:#10243E;font-weight:800;font-size:13px;border-radius:999px;padding:2px 10px;margin-bottom:6px}
-.best{border:2px solid #1D48A8}.mo{font-size:18px;font-weight:800;color:#1D48A8!important;margin-top:6px!important}
-footer{margin-top:40px;font-size:14px;color:#3B536F}
-</style></head>
-<body><div class="w">
-<nav class="top"><a class="brand" href="/"><img src="/logo.svg" alt="">BoardRounds</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav>
+<link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/page.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol><symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></symbol><symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></symbol><symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="15" r="1"/><circle cx="15" cy="9" r="1"/><circle cx="9" cy="15" r="1"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M21 20a5 5 0 0 0-4-4.9"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 10h10M7 14h6"/></symbol><symbol id="i-stetho" viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v2a4 4 0 0 0 8 0v-1"/><circle cx="18" cy="12" r="2"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0M12 17l4-5"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/></symbol></defs></svg>
 
-<div class="hero"><img class="mark" src="/logo.svg" alt=""><h1>Study for USMLE Step 1 and Step 2 CK, a little every day.</h1>
-<p class="lead">BoardRounds is a daily study app for medical students. Play boards of clues, work up short clinical cases, redo what you miss, and keep a streak. It is free to start.</p>
-<div class="btns">
-<a class="p" href="https://apps.apple.com/us/app/id6816671269">Download on the App Store</a>
-<a class="s" href="https://boardrounds-web.pages.dev/">Open the web app</a>
+<header class="hero">
+<div class="container">
+<nav class="nav" aria-label="Main">
+<a class="brand" href="/"><img src="/logo.svg" alt="" width="37" height="26">BoardRounds</a>
+<a href="#exams">Step 1 and Step 2 CK</a><a href="#founders">Founders</a><a href="#pricing">Pricing</a>
+<a class="btn btn-primary" href="https://apps.apple.com/us/app/id6816671269">Get the app</a>
+</nav>
+<div class="hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">USMLE Step 1 and Step 2 CK</p>
+<h1>Stop recognizing. Start <em>recalling.</em></h1>
+<p class="lead">A game of USMLE clues that makes you produce the answer first.</p>
+<div class="actions">
+<a class="btn btn-primary" href="https://apps.apple.com/us/app/id6816671269">Download on the App Store</a>
+<a class="btn btn-quiet" href="https://boardrounds-web.pages.dev/">Open the web app</a>
 </div>
-<p class="small">Available for iPhone and iPad, and in your web browser. Use the same account on both.</p>
+<p class="note muted">Free to start. Step 1 and Step 2 CK on iPhone, iPad and web, one account.</p>
+</div>
+<div class="stage">
+<img class="phone p1" src="/img/phone-board.jpg" width="720" height="1562" alt="The BoardRounds board on iPhone: six organ-system columns, five tiles each, worth 20 to 100 points.">
+<img class="phone p2" src="/img/phone-clue.jpg" width="720" height="1562" alt="A clue about interferon-gamma, with the correct response revealed and buttons to grade yourself.">
+</div>
+</div>
+</div>
+</header>
+<div class="strip"><div class="container"><ul><li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>iPhone, iPad and web, one account</li><li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>No advertising, no tracking</li><li><svg class="ico" aria-hidden="true"><use href="#i-loop"/></svg>Misses come back on a schedule</li><li><svg class="ico" aria-hidden="true"><use href="#i-flame"/></svg>1-week free trial of Premium</li></ul></div></div>
+
+<main>
+<section id="exams">
+<div class="container">
+<div class="head"><p class="eyebrow">Choose your exam</p><h2>Pick your exam. See <em>what you get.</em></h2></div>
+<div class="tabs" role="tablist" aria-label="Exam">
+<button class="tab" role="tab" id="tab-s1" aria-controls="panel-s1" aria-selected="true">Step 1</button>
+<button class="tab" role="tab" id="tab-s2" aria-controls="panel-s2" aria-selected="false" tabindex="-1">Step 2 CK</button>
 </div>
 
-<section>
-<h2>What you can do</h2>
-<div class="g">
-<div class="c"><h3>Boards of clues (Step 1)</h3><p>Answer clues by system and topic, get the explanation, and come back to what you missed.</p></div>
-<div class="c"><h3>Short cases (Step 2 CK)</h3><p>Work up a patient, then pick the next best step and the diagnosis.</p></div>
-<div class="c"><h3>Daily review</h3><p>Missed items return on a schedule so you can redo them.</p></div>
-<div class="c"><h3>Study Lab</h3><p>Log your study time and see how your week is going.</p></div>
-<div class="c"><h3>Streaks and goals</h3><p>Set a daily goal and keep your streak going.</p></div>
+<div class="panel" role="tabpanel" id="panel-s1" aria-labelledby="tab-s1">
+<div class="panel-top">
+<div><h3 class="panel-title">Step 1: boards of clues.</h3><p class="lead">Pick a tile, type the answer, then grade yourself.</p></div>
+<dl class="meta"><div><dt>Clues</dt><dd>2,487 clues by organ system, harder on higher tiles.</dd></div><div><dt>Answer</dt><dd>Type your answer. Typos are fine.</dd></div><div><dt>Learn</dt><dd>An explanation after every clue.</dd></div><div><dt>Review</dt><dd>Misses come back: redo today, retention check in 3 days.</dd></div></dl>
+</div>
+<div class="shots shots-s1">
+<img src="/img/phone-board.jpg" width="720" height="1562" loading="lazy" alt="The BoardRounds board on iPhone: six organ-system columns, five tiles each, worth 20 to 100 points.">
+<img src="/img/phone-clue.jpg" width="720" height="1562" loading="lazy" alt="A clue about interferon-gamma, with the correct response revealed and buttons to grade yourself.">
+<img class="ipad" src="/img/ipad-board.jpg" width="1000" height="1326" loading="lazy" alt="The BoardRounds board on iPad, with answered tiles marked.">
+</div>
+<h3 class="sub">Everything in Step 1, and what it is for</h3>
+<div class="cards"><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg></span><h4>Boards by organ system</h4><p>Studying by system keeps related facts together, so you see how diseases, drugs and mechanisms connect.</p><p class="how"><b>How you use it.</b> Pick categories or Random, then Quick (one round of 30 clues plus Final Rounds) or Classic (a second round with doubled values).</p><span class="tag">Classic is Premium</span></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-type"/></svg></span><h4>Type the answer first</h4><p>Producing an answer from memory builds recall. Recognizing it from a list does not.</p><p class="how"><b>How you use it.</b> Answer in your own words as a question. Abbreviations and small typos are accepted, then you grade yourself honestly.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><h4>An explanation after every clue</h4><p>Knowing why an answer is right matters more than knowing that it is.</p><p class="how"><b>How you use it.</b> Read the explanation after the reveal. If you disagree with the grading, override it up to 3 times a day.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-loop"/></svg></span><h4>Redo mistakes</h4><p>Spaced review is how a missed fact becomes a known one.</p><p class="how"><b>How you use it.</b> Misses go to Redo today, then a retention check 3 days later. Boards also favor clues you have not seen.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-dice"/></svg></span><h4>Double Dose and Final Rounds</h4><p>Wagering on your own confidence makes you face what you actually know.</p><p class="how"><b>How you use it.</b> A hidden Double Dose tile lets you wager before you see the clue. Final Rounds shows the category, takes your wager, then gives you 30 seconds.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span><h4>Group games</h4><p>Studying with classmates is easier to keep up when it is a game.</p><p class="how"><b>How you use it.</b> Pass the device around. Only the player who picked the tile answers.</p><span class="tag">Hosting is Premium</span></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><h4>Custom boards and the Topic path</h4><p>Your weak spots and your exam date should decide what you study.</p><p class="how"><b>How you use it.</b> Pick the exact sections for a custom board, or follow a topic’s lessons from easy to advanced on the Topic path.</p><span class="tag">Custom is Premium</span></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg></span><h4>Tag why you missed it</h4><p>Patterns in your misses show what to fix: speed, a mix-up, or a gap.</p><p class="how"><b>How you use it.</b> After a miss, tag it: did not know it, answered too fast or mixed it up. Your weekly summary shows the pattern.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span><h4>Study Lab and Readiness</h4><p>Seeing your study time, sleep and accuracy together shows what a good week looks like for you.</p><p class="how"><b>How you use it.</b> Log questions, time and sleep in 5 seconds from Today’s plan. Add your exam date for a Readiness estimate. It is not a score prediction.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg></span><h4>Export to Anki</h4><p>Cards made from your own misses are worth more than a stock deck.</p><p class="how"><b>How you use it.</b> Export what you missed as cards every 3 days, from Home, Saved clues or Study Lab.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-flame"/></svg></span><h4>Streaks, leagues and friends</h4><p>A daily habit beats a heroic weekend.</p><p class="how"><b>How you use it.</b> Keep a streak, climb the weekly league and cheer on friends. A Shift Cover protects your streak on a day you cannot study.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg></span><h4>Report an issue</h4><p>A study bank is only useful if it is right.</p><p class="how"><b>How you use it.</b> Tap Report an issue under any clue to tell us what to fix. Corrections ship in updates.</p></article></div>
+</div>
+
+<div class="panel" role="tabpanel" id="panel-s2" aria-labelledby="tab-s2">
+<div class="panel-top">
+<div><h3 class="panel-title">Step 2 CK: short cases.</h3><p class="lead">Work up a patient, then make the call.</p></div>
+<dl class="meta"><div><dt>Cases</dt><dd>1,400+ cases across IM, FM, Surgery, OB/GYN, Peds, Psych, Neuro and EM.</dd></div><div><dt>Differential</dt><dd>Type your differential before you see any options.</dd></div><div><dt>Workup</dt><dd>Pull only the workup you need. Every item costs a little.</dd></div><div><dt>The call</dt><dd>Pick the diagnosis, then the next best step.</dd></div><div><dt>Review</dt><dd>Missed cases come back in a week.</dd></div></dl>
+</div>
+<div class="shots shots-s2">
+<figure class="s2" aria-label="Step 2 screen: build your differential">
+<div class="s2-bar">Build your differential</div>
+<p class="s2-small">Type up to 5 diagnoses before you see anything else. Abbreviations and small typos are fine.</p>
+<p class="s2-card">A 78-year-old woman has lightheadedness and a near-syncopal episode. Her pulse is 36/min and regular and blood pressure is 90/60 mmHg.</p>
+<div class="s2-chips"><span>Complete heart block</span><span>Sick sinus syndrome</span><span>Mobitz II</span></div>
+<div class="s2-input"><span>Type a diagnosis</span><b>Add</b></div>
+</figure>
+<figure class="s2" aria-label="Step 2 screen: your workup">
+<div class="s2-bar">Your workup</div>
+<p class="s2-small">Pull only what you need. Each item lowers your efficiency a little.</p>
+<div class="s2-item"><span>History</span><i>5</i></div>
+<div class="s2-item open"><span>Exam</span><i>5</i><em>Cannon A waves and bradycardia.</em></div>
+<div class="s2-item open"><span>Labs</span><i>10</i><em>Electrolytes and troponin normal.</em></div>
+<div class="s2-item"><span>Imaging</span><i>15</i></div>
+</figure>
+<figure class="s2" aria-label="Step 2 screen: make the call">
+<div class="s2-bar">Most likely diagnosis</div>
+<div class="s2-opt">Mobitz type II second-degree block</div>
+<div class="s2-opt on">Third-degree (complete) atrioventricular block</div>
+<div class="s2-opt">First-degree atrioventricular block</div>
+<div class="s2-bar s2-bar2">Next best step</div>
+<div class="s2-opt on">Transcutaneous pacing and atropine as a bridge, followed by permanent pacemaker placement</div>
+<div class="s2-opt">Observation</div>
+</figure>
+</div>
+<p class="fine">Screens redrawn from a real case in the app.</p>
+<h3 class="sub">Everything in Step 2 CK, and what it is for</h3>
+<div class="cards"><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg></span><h4>Build a differential first</h4><p>Naming diagnoses before you see options trains the thinking an exam, and a ward, asks of you.</p><p class="how"><b>How you use it.</b> You see only the chief complaint. Type up to 5 diagnoses. Abbreviations like PE and MI and small typos count.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg></span><h4>The board of possibilities</h4><p>Seeing the full list afterward shows what you did not consider.</p><p class="how"><b>How you use it.</b> The case’s possibilities are revealed in no particular order, and the ones you named are marked green.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span><h4>Your workup, with a cost</h4><p>Real medicine is about ordering what changes your thinking, not everything.</p><p class="how"><b>How you use it.</b> Pull history, exam, labs and imaging. Each item costs a little efficiency, so pull only what you need.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-stetho"/></svg></span><h4>Diagnosis, then next best step</h4><p>The exam asks for the action, not only the label.</p><p class="how"><b>How you use it.</b> Pick the most likely diagnosis, then the next best step, then say how sure you are.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg></span><h4>Calibrated confidence</h4><p>Being certain and wrong is the costly mistake. Honest uncertainty costs little.</p><p class="how"><b>How you use it.</b> Rate yourself Guessing, Fairly sure or Certain on each call. Your CAL score shows how well confidence matched results.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><h4>An attending-style debrief</h4><p>A good debrief teaches the reasoning, not only the answer.</p><p class="how"><b>How you use it.</b> Read the explanation after each case. Missed cases come back in 1 week.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></span><h4>A daily shift and rotations</h4><p>A daily assignment removes the question of what to study today.</p><p class="how"><b>How you use it.</b> Your DUE shift is the next lesson on your Topic path, plus cases due for review. Take extra shifts in IM, FM, Surgery, OB/GYN, Peds, Psych, Neuro or EM.</p><span class="tag">Daily shift is free</span></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span><h4>Your vitals</h4><p>Three numbers show how you work, not only how often you are right.</p><p class="how"><b>How you use it.</b> ACC is accuracy, EFF is efficiency (0 to 100) and CAL is calibration (1.00 is perfect).</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><h4>Exam Booster and Finish by a date</h4><p>Studying against a deadline works better than studying forever.</p><p class="how"><b>How you use it.</b> Add your NBME or shelf score report by rotation so shifts target your weakest. Or pick rotations and a date and the lessons spread over the days left.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg></span><h4>Tag why you missed it</h4><p>Knowing why you missed a case tells you what to change.</p><p class="how"><b>How you use it.</b> After a miss, tag it: too fast, misread, overconfident or guessed.</p></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg></span><h4>Export to Anki</h4><p>Cloze cards from your own missed cases turn mistakes into review.</p><p class="how"><b>How you use it.</b> Export missed cases every 3 days from Home, Saved cases or Study Lab.</p><span class="tag">Premium</span></article><article class="card"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-wifi"/></svg></span><h4>Offline study</h4><p>Wards, trains and flights do not have signal.</p><p class="how"><b>How you use it.</b> Premium gets about two hours of offline study in each mode and syncs when you reconnect.</p><span class="tag">Premium</span></article></div>
+</div>
 </div>
 </section>
 
-<section>
-<h2>Pricing</h2>
-<div class="g">
-<div class="c"><h3>Free</h3><p class="price">$0</p><p>Start studying with free mode. No payment needed.</p></div>
-<div class="c"><h3>Premium, monthly</h3><p class="price">$9.99</p><p>per month, billed monthly in US dollars.</p></div>
-<div class="c best"><span class="save">Best value: save 40%</span><h3>Premium, yearly</h3><p class="price">$71.99</p><p>per year, billed once a year in US dollars.</p><p class="mo">Works out to about $6.00 per month</p><p class="small">Compared with $9.99 per month, or $119.88 over 12 months, when billed monthly.</p></div>
+<section class="alt">
+<div class="container">
+<div class="head"><p class="eyebrow">Spaced review</p><h2>What you miss <em>comes back.</em></h2></div>
+<div class="loop">
+<div><p class="when">Today</p><p>Redo each missed clue the same day. No XP, but it opens the check.</p></div>
+<div><p class="when">In 3 days</p><p>One try at a retention check. Correct earns half the clue’s original XP.</p></div>
+<div><p class="when">If you miss it</p><p>It goes back to the start of the loop.</p></div>
 </div>
-<p class="small">Premium subscriptions are available in the iPhone and iPad app, and in the web app. Web subscriptions are billed securely through Stripe.</p>
-<p><b>Cancelling:</b> you can cancel at any time. Cancelling stops the next renewal, and you keep Premium until the end of the period you already paid for, like other app subscriptions. We do not refund or credit unused time or partial periods, except where the law requires it. In the app, cancel in your iPhone Settings under your name, then Subscriptions. For subscriptions bought on this website, use the manage-subscription link in your purchase email. See the <a href="/terms/">Terms of Use</a> for details.</p>
+</div>
 </section>
 
-<section>
-<h2>Contact</h2>
-<p>Questions or problems: <a href="mailto:support@boardrounds.app">support@boardrounds.app</a>. More help is on the <a href="/support/">support page</a>.</p>
+<section class="founders" id="founders">
+<div class="container split">
+<div><p class="eyebrow">Founding Members</p><h2>Only 250 Founding Member badges will <em>ever exist.</em></h2>
+<p class="lead">The first 250 Premium members get a permanent crown on their profile. A number is never issued twice.</p></div>
+<div class="count" aria-live="polite">
+<p class="bignum" id="fm-num">250</p>
+<p class="count-label" id="fm-label">badges, ever</p>
+<div class="meter" id="fm-meter" hidden><div class="meter-fill" id="fm-fill"></div></div>
+</div>
+</div>
 </section>
+
+<section id="pricing">
+<div class="container">
+<div class="head"><p class="eyebrow">Plans</p><h2>Free to start, Premium for <em>more.</em></h2></div>
+<div class="plans">
+<div class="plan"><h3>Free</h3><p class="price">$0</p><p>Start studying with free mode. No payment needed.</p></div>
+<div class="plan"><h3>Premium, monthly</h3><p class="price">$9.99</p><p>per month, billed monthly in US dollars.</p></div>
+<div class="plan best"><span class="tag">Best value: save 40%</span><h3>Premium, yearly</h3><p class="price">$71.99</p><p>per year, billed once a year in US dollars.</p><p class="mo">Works out to about $6.00 per month</p><p>Compared with $9.99 per month, or $119.88 over 12 months, when billed monthly.</p></div>
+</div>
+<p class="fine">Premium subscriptions are available in the iPhone and iPad app, and in the web app. Web subscriptions are billed securely through Stripe.</p>
+<p class="fine"><b>Cancelling:</b> you can cancel at any time. Cancelling stops the next renewal, and you keep Premium until the end of the period you already paid for, like other app subscriptions. We do not refund or credit unused time or partial periods, except where the law requires it. In the app, cancel in your iPhone Settings under your name, then Subscriptions. For subscriptions bought on this website, use the manage-subscription link in your purchase email. See the <a href="/terms/">Terms of Use</a> for details.</p>
+</div>
+</section>
+
+<section class="cta">
+<div class="container split">
+<div><h2>Start today’s <em>board.</em></h2>
+<p class="lead">Your streak starts with one.</p></div>
+<div class="actions">
+<a class="btn btn-primary" href="https://apps.apple.com/us/app/id6816671269">Download on the App Store</a>
+<a class="btn btn-quiet" href="https://boardrounds-web.pages.dev/">Open the web app</a>
+</div>
+</div>
+</section>
+</main>
 
 <footer>
-<p><a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms of Use</a> &middot; <a href="/support/">Support</a></p>
+<div class="container">
+<div class="links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/support/">Support</a><a href="mailto:support@boardrounds.app">support@boardrounds.app</a></div>
 <p>BoardRounds is an independent study aid for education only and is not medical advice. It does not guarantee any exam score or result. It is not affiliated with the USMLE program, FSMB or NBME.</p>
 <p>&copy; 2026 Lee Bublil. All rights reserved.</p>
+</div>
 </footer>
-</div></body></html>
+<script src="/page.js" defer></script>
+</body></html>

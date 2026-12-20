@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BoardRounds: Account</title>
 <meta name="robots" content="noindex">
-<style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:480px;margin:0 auto;padding:32px 20px;color:#10243E;line-height:1.5;background:#F3F6FB}h1{font-size:26px}a{color:#1D48A8}nav a{margin-right:14px}.row{position:relative;margin-top:12px}input{width:100%;box-sizing:border-box;font-size:16px;padding:14px 48px 14px 14px;border:2px solid #C9D4E8;border-radius:12px;background:#fff;color:#10243E}button.go{width:100%;margin-top:16px;font-size:16px;font-weight:700;padding:14px;border:0;border-radius:12px;background:#1D48A8;color:#fff}button.go:disabled{opacity:.5}button.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;padding:8px;cursor:pointer}.err{color:#B3261E;font-weight:600;margin-top:12px}.ok{color:#1B7A3E;font-weight:600}.hide{display:none}</style></head>
+<style>html{color-scheme:dark;background:#0A1426}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:480px;margin:0 auto;padding:32px 20px;color:#C3D2EA;line-height:1.5;background:#0A1426}h1{font-size:26px;color:#E9F0FC}a{color:#7EA2FF}nav a{margin-right:14px}.row{position:relative;margin-top:12px}input{width:100%;box-sizing:border-box;font-size:16px;padding:14px 48px 14px 14px;border:2px solid #223A60;border-radius:12px;background:#101F3A;color:#E9F0FC}button.go{width:100%;margin-top:16px;font-size:16px;font-weight:700;padding:14px;border:0;border-radius:12px;background:#F4C542;color:#10243E}button.go:disabled{opacity:.5}button.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;padding:8px;cursor:pointer}.err{color:#FF8A80;font-weight:600;margin-top:12px}.ok{color:#6EE7A8;font-weight:600}.hide{display:none}</style></head>
 <body>
 <nav><a href="/">BoardRounds</a></nav>
 <h1 id="title">BoardRounds</h1>
@@ -22,7 +22,7 @@
   var token = h.get('access_token'), type = h.get('type') || q.get('type'), error = h.get('error_code') || q.get('error_code') || h.get('error') || q.get('error');
   try { history.replaceState(null, '', location.pathname); } catch (e) {}
   function say(title, text) { $('title').textContent = title; $('msg').textContent = text; }
-  var EYE = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5B6B86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/><path class="x" d="M4 4l16 16" style="display:none"/></svg>';
+  var EYE = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#93A7C6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/><path class="x" d="M4 4l16 16" style="display:none"/></svg>';
   Array.prototype.forEach.call(document.querySelectorAll('button.eye'), function (b) {
     b.innerHTML = EYE;
     b.addEventListener('click', function () { var i = $(b.getAttribute('data-for')), on = i.type === 'password'; i.type = on ? 'text' : 'password'; b.querySelector('.x').style.display = on ? '' : 'none'; });
